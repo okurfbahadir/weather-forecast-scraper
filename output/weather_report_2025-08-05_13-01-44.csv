@@ -1,0 +1,7 @@
+Date,DayPart,Temp (F),Temp (C),Weather,RealFeel (F),RealFeel (C),Humidity (%)
+2025-08-05,Morning,85,29.4,Partly Cloudy,88,31.1,65
+2025-08-05,Afternoon,90,32.2,Sunny,95,35.0,55
+2025-08-05,Night,78,25.6,Clear,80,26.7,72
+2025-08-06,Morning,83,28.3,Mostly Cloudy,86,30.0,68
+2025-08-06,Afternoon,89,31.7,Hot,94,34.4,60
+2025-08-06,Night,77,25.0,Clear,78,25.6,70
