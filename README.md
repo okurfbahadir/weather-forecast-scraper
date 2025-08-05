@@ -13,7 +13,7 @@ This project scrapes 30-day weather forecast data from AccuWeather using Seleniu
 - Converts Fahrenheit to Celsius
 - Saves forecast data to a timestamped CSV file
 - Designed for hourly execution (via cron or task scheduler)
-- Compatible with Python 3.1+ (uses `.format()` instead of f-strings)
+- Compatible with Python 3.11+
 
 ## 📦 Requirements
 
